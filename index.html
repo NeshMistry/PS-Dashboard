@@ -228,7 +228,70 @@ button{cursor:pointer}
 .lib-variant-hd{display:flex;align-items:center;gap:9px;flex-wrap:wrap;font-size:12px;font-weight:700;color:var(--text);margin:16px 0 8px;padding:8px 12px;background:var(--warn);border:1px solid var(--warn-ln);border-radius:var(--radius)}
 .lib-variant-hd span{font-weight:400;color:var(--text2);font-size:11px}
 .lib-variant-hd .btn{margin-left:auto}
+.say-strip{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:12px;padding:9px 12px;background:var(--blue-lt);border:1px solid var(--border);border-left:3px solid var(--tool);border-radius:var(--radius)}
+.say-strip-lbl{font-size:11px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;color:var(--text);margin-right:4px}
+.say-chip{font-size:11.5px;font-weight:600;padding:4px 11px;border-radius:20px;border:1px solid var(--tool);background:var(--surface);color:var(--tool);cursor:pointer;transition:all .12s;font-family:inherit}
+.say-chip:hover{background:var(--tool);color:var(--on-navy)}
+.say-modal-box{max-width:640px;max-height:86vh}
+.say-modal-top{display:flex;align-items:center;gap:9px;margin-bottom:10px}
+.say-pts{margin:0;padding-left:18px}
+.say-pts li{font-size:13px;line-height:1.55;color:var(--text);padding:4px 0}
+.say-pts li::marker{color:var(--tool)}
+.say-pts code{font-family:'Courier New',monospace;font-size:12px;font-weight:700;background:var(--surface2);border:1px solid var(--border);border-radius:4px;padding:1px 6px;color:var(--code-fg);white-space:nowrap}
+.say-doc{display:inline-block;margin-top:10px;font-size:12px;font-weight:600;color:var(--link-fg);text-decoration:none}
+.say-doc:hover{text-decoration:underline}
+.say-cards-hd{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.say-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:12px 16px;margin-bottom:10px}
+.say-card.editing{border-style:dashed;border-color:var(--border2)}
+.say-card-top{display:flex;align-items:center;gap:9px;margin-bottom:6px}
+.say-lbl{display:block;font-size:11px;font-weight:600;color:var(--text2);margin:9px 0 4px}
+.lang-tab{padding:12px 16px 14px}
+.lang-intro{font-size:12px;color:var(--text2);margin-bottom:10px}
+.lang-card{background:var(--surface);border:1px solid var(--border);border-left:3px solid var(--tool);border-radius:var(--radius);padding:10px 14px;margin-bottom:9px}
+.lang-card.editing{border-style:dashed;border-left-style:solid}
+.lang-card .say-card-top{margin-bottom:4px}
+.lang-pin{font-size:10px;font-weight:600;color:var(--text3);border:1px solid var(--border);border-radius:9px;padding:1px 7px}
+.lang-foot{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:6px}
+.lang-foot select{max-width:300px}
+.lang-badge{display:inline-flex;align-items:center;justify-content:center;min-width:16px;height:16px;padding:0 4px;margin-left:6px;border-radius:9px;background:var(--surface2);border:1px solid var(--border);color:var(--text2);font-size:10px;font-weight:700;line-height:1}
+.say-doc-row{display:grid;grid-template-columns:1fr 2fr;gap:10px}
+@media(max-width:700px){.say-doc-row{grid-template-columns:1fr}.say-pts code{white-space:normal}}
 .shared-tag{font-size:10px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--tool);border:1px solid var(--tool);border-radius:20px;padding:0 7px;margin-left:auto}
+/* ── Customers & Hours ── */
+.hrs-stats{grid-template-columns:repeat(5,1fr)}
+.hrs-note{font-size:12.5px;color:var(--text2);background:var(--surface);border:1px solid var(--border);border-left:3px solid var(--warn-ln);border-radius:var(--radius);padding:9px 12px;margin:-6px 0 18px;line-height:1.55}
+.hrs-sec-hd{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:8px}
+.hrs-sec{font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:var(--text)}
+.hrs-chk{font-size:12px;color:var(--text2);display:flex;align-items:center;gap:5px;cursor:pointer;margin-left:auto}
+.hrs-list{display:flex;flex-direction:column;gap:6px}
+.hrs-cust{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden}
+.hrs-cust.closed .hrs-cust-name{color:var(--text3)}
+.hrs-cust-row{display:grid;grid-template-columns:16px minmax(180px,1.4fr) minmax(110px,.8fr) minmax(120px,1fr) 150px;align-items:center;gap:12px;padding:10px 14px;cursor:pointer}
+.hrs-cust-row:hover{background:var(--surface2)}
+.hrs-chev{font-size:11px;color:var(--text3);transition:transform .12s}.hrs-chev.open{transform:rotate(90deg)}
+.hrs-cust-name{font-size:13.5px;font-weight:600;color:var(--text);display:flex;align-items:center;gap:7px}
+.hrs-cust-meta{font-size:11.5px;color:var(--text3)}
+.hrs-cust-num{font-size:12px;color:var(--text2);text-align:right;white-space:nowrap}
+.hrs-dot{width:8px;height:8px;border-radius:50%;display:inline-block;flex:none}.hrs-dot.crit{background:var(--crit-ln)}.hrs-dot.warn{background:var(--warn-ln)}
+.hrs-bar{height:7px;background:var(--surface2);border:1px solid var(--border);border-radius:5px;overflow:hidden}
+.hrs-fill{height:100%;background:var(--navy);border-radius:5px}.hrs-fill.warn{background:var(--warn-ln)}.hrs-fill.crit{background:var(--crit-ln)}
+.hrs-proj-wrap{overflow-x:auto;border-top:1px solid var(--border)}
+.hrs-sec-hd+.hrs-proj-wrap{border:1px solid var(--border);border-radius:var(--radius-lg);background:var(--surface)}
+.hrs-tbl{width:100%;border-collapse:collapse;font-size:12.5px;color:var(--text)}
+.hrs-tbl th{text-align:left;font-size:10.5px;font-weight:700;letter-spacing:.3px;text-transform:uppercase;color:var(--text3);padding:8px 10px;border-bottom:1px solid var(--border);white-space:nowrap}
+.hrs-tbl td{padding:9px 10px;border-bottom:1px solid var(--border);vertical-align:top}
+.hrs-tbl tr:last-child td{border-bottom:none}
+.hrs-tbl .r{text-align:right;white-space:nowrap}
+.hrs-tbl tr.closed td{opacity:.6}
+.hrs-pkg{font-weight:600}
+.hrs-sub{font-size:11px;color:var(--text3);margin-top:3px}
+.hrs-flags{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}
+.hrs-flag{font-size:10.5px;font-weight:600;padding:1px 7px;border-radius:9px;border:1px solid var(--border);color:var(--text2);white-space:nowrap}
+.hrs-flag.warn{background:var(--warn);border-color:var(--warn-ln);color:var(--warn-fg)}
+.hrs-flag.crit{background:var(--crit);border-color:var(--crit-ln);color:var(--crit-fg)}
+.hrs-mute{color:var(--text3)}.hrs-warn-t{color:var(--warn-fg);font-weight:600}.hrs-crit-t{color:var(--crit-fg);font-weight:600}
+.hrs-foot{font-size:11px;color:var(--text3);margin-top:12px;line-height:1.5}
+@media(max-width:900px){.hrs-stats{grid-template-columns:repeat(2,1fr)}.hrs-cust-row{grid-template-columns:16px 1fr 120px}.hrs-cust-meta,.hrs-cust-bar{display:none}}
 /* ── Coverage tab ── */
 .cov-badge{display:inline-flex;align-items:center;justify-content:center;min-width:16px;height:16px;padding:0 4px;margin-left:6px;border-radius:9px;background:var(--warn-ln);color:#231556;font-size:10px;font-weight:700;line-height:1}
 .cov-intro{font-size:11.5px;color:var(--text3);margin-bottom:12px;line-height:1.5}
@@ -470,13 +533,17 @@ span.tb-name{color:var(--text)}
 <nav class="sidebar" id="sidebar">
   <div class="sidebar-logo">
     <div class="logo-mark"><svg class="brand-logo" aria-label="Delinea" viewBox="0 0 1179 268" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="Layer_1" overflow="hidden"><g><g><path d="M46.7 217.3 3.2 217.3 3.2 42.7 46.6 42.7 46.6 217.3ZM408.4 173.7 270 173.7C273 203.2 288.7 222.8 319.3 222.8 340.2 222.8 355.7 213.4 364.1 195.5L406.2 208.3C391.3 243.5 357.9 262.8 321.8 262.8 262.8 262.8 224.2 221.4 224.2 164 224.2 98.7 265.4 60.9 319.3 60.9 381.8 60.9 413 108.7 408.4 173.7ZM365.1 141.5C361.8 113.8 349.4 98.3 321.1 98.3 292.8 98.3 276.2 112.3 271 141.5L365.1 141.5ZM952.2 173.7 813.8 173.7C816.8 203.2 832.5 222.8 863.1 222.8 884 222.8 899.5 213.4 907.9 195.5L950 208.3C935.1 243.5 901.7 262.8 865.6 262.8 806.6 262.8 768 221.4 768 164 768 98.7 809.2 60.9 863.1 60.9 925.6 60.9 956.8 108.7 952.2 173.7ZM908.9 141.5C905.6 113.8 893.2 98.3 864.9 98.3 836.6 98.3 820 112.3 814.8 141.5L908.9 141.5ZM427.5 257.5 470.2 257.5 470.2 2.5 427.5 2.5 427.5 257.5ZM501.2 257.5 543.8 257.5 543.8 66.2 501.2 66.2 501.2 257.5ZM501.2 47.2 543.8 47.2 543.8 2.5 501.2 2.5 501.2 47.2ZM675.4 60.9C650.3 60.9 629.3 70.6 612.9 92L612.9 66.2 574.8 66.2 574.8 257.4 618 257.4 618 159.2C618 126.5 630.1 100.9 662.8 100.9 698.2 100.9 707.4 130.3 707.4 165.4L707.4 257.4 750.6 257.4 750.6 150.7C750.6 104.2 732 60.9 675.4 60.9ZM1134.2 140.1 1134.2 257.5 1096.8 257.5 1096.8 231.7C1079.5 254.5 1058.2 262.8 1029.6 262.8 988.4 262.8 965.5 236.8 965.5 205.1 965.5 175.7 980.5 157.5 1009.1 147.9 1034 140 1065.5 136.4 1092.3 132.4 1090.5 108.3 1077.2 100.2 1053.2 100.2 1037.9 100.2 1017.3 106.5 1011.4 126.9L972.4 114.7C977.2 98.6 986.1 85.6 999.4 75.8 1012.7 66 1030.6 61.1 1053.1 61.1 1113.5 61.1 1130.7 94.6 1133 117.4 1133.9 124.2 1134.2 131.8 1134.2 140.1ZM1091.9 167.3C1077.8 169.5 1063.5 171.8 1048.2 174.8 1029.3 178.6 1007.5 185.1 1007.5 204.4 1007.5 217.3 1016.9 228.7 1038.3 228.7 1069.8 228.7 1090.3 207.6 1091.5 178.3 1091.7 174.2 1091.9 167.3 1091.9 167.3ZM1091.9 166.6C1091.9 166.3 1091.9 166.2 1091.9 166.6L1091.9 166.6ZM1091.9 167 1091.9 166.6 1091.9 167ZM97.2 2.5 46.7 2.5 46.7 42.7C46.7 42.7 69.3 42.6 84.6 42.7 96.9 42.8 104 42.7 112.7 44.6 150.1 51.7 164.3 91.7 164.3 130 164.3 168.3 150.1 208.2 112.7 215.4 104.1 217.3 96.9 217.3 84.6 217.3 69.2 217.4 46.7 217.3 46.7 217.3L46.7 257.5 97.2 257.5C179.9 257.5 209.4 189.7 209.4 130 209.4 70.3 179.8 2.5 97.2 2.5Z" fill="#FFFFFF"/></g></g></svg></div>
-    <div class="logo-sub">PS Deployment Dashboard by Hinesh Mistry</div>
+    <div class="logo-sub">PS Deployment Dashboard</div>
   </div>
   <div style="flex:1;overflow-y:auto">
     <div class="nav-section">Views</div>
     <button class="nav-btn" id="nav-overview" onclick="showView('overview')">
       <svg class="nb-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3h12M2 8h12M2 13h12" stroke-linecap="round"/><circle cx="5" cy="3" r="1.4" fill="currentColor" stroke="none"/><circle cx="9" cy="8" r="1.4" fill="currentColor" stroke="none"/><circle cx="6" cy="13" r="1.4" fill="currentColor" stroke="none"/></svg>
       Overview
+    </button>
+    <button class="nav-btn" id="nav-hours" onclick="showView('hours')">
+      <svg class="nb-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="6.3"/><path d="M8 4.3V8l2.6 1.7" stroke-linecap="round"/></svg>
+      Customers &amp; Hours
     </button>
     <button class="nav-btn active" id="nav-dashboard" onclick="showView('dashboard')">
       <svg class="nb-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="1" width="6" height="6" rx="1"/><rect x="9" y="1" width="6" height="6" rx="1"/><rect x="1" y="9" width="6" height="6" rx="1"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg>
@@ -493,6 +560,10 @@ span.tb-name{color:var(--text)}
     <button class="nav-btn" id="nav-library" onclick="showView('library')">
       <svg class="nb-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 2.5h4.5a1.5 1.5 0 011.5 1.5v10a1 1 0 00-1-1H2zM14 2.5H9.5A1.5 1.5 0 008 4v10a1 1 0 011-1h5z"/></svg>
       Reference Library
+    </button>
+    <button class="nav-btn" id="nav-say" onclick="showView('say')">
+      <svg class="nb-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3h12v8H7l-3 2.5V11H2z"/><path d="M5 6h6M5 8.2h4"/></svg>
+      Say it right
     </button>
     <button class="nav-btn" id="nav-toolbox" onclick="showView('toolbox')">
       <svg class="nb-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 6h14v8H1z"/><path d="M5 6V4a1.5 1.5 0 011.5-1.5h3A1.5 1.5 0 0111 4v2M1 9.5h14"/><path d="M7 9v1.5h2V9"/></svg>
@@ -604,6 +675,36 @@ span.tb-name{color:var(--text)}
       <div id="prereq-content"></div>
     </div>
 
+    <!-- Customers & Hours view -->
+    <div class="view" id="view-hours">
+      <div class="editor-header">
+        <div>
+          <div class="editor-title">Customers &amp; Hours</div>
+          <div class="editor-sub">Hours purchased vs used from Salesforce PSA, for every project you're assigned to. Refreshed by importing the weekly file. Held in this browser only. <span id="hrs-meta"></span></div>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <button class="btn sm primary" onclick="hrsImportClick()">⤓ Import hours file</button>
+          <button class="btn sm" id="hrs-clear" onclick="hrsClear()" style="display:none">Clear</button>
+          <input type="file" id="hrs-file" accept=".json,application/json" style="display:none" onchange="hrsImportFile(this)">
+        </div>
+      </div>
+      <div id="hrs-content"></div>
+    </div>
+
+    <!-- Say it right view -->
+    <div class="view" id="view-say">
+      <div class="editor-header">
+        <div>
+          <div class="editor-title">Say it right</div>
+          <div class="editor-sub">Key technical points for the concepts that come up on calls — flows, ports and rules of thumb. Cards appear on the matching phases and are shared across all projects.</div>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <button class="btn sm primary" onclick="sayNew()">+ New card</button>
+        </div>
+      </div>
+      <div id="say-content"></div>
+    </div>
+
     <!-- Reference Library view -->
     <div class="view" id="view-library">
       <div class="editor-header">
@@ -633,6 +734,11 @@ span.tb-name{color:var(--text)}
 
   </main>
 </div>
+</div>
+
+<!-- ── Say it right card modal ─────────────────────────────── -->
+<div class="modal-overlay hidden" id="say-modal" onclick="if(event.target===this)sayClose()">
+  <div class="modal say-modal-box" id="say-modal-body"></div>
 </div>
 
 <!-- ── Package Edit Modal ─────────────────────────────────── -->
@@ -1610,6 +1716,353 @@ function openOneNote(){
   window.open(l.web,'_blank','noopener');
 }
 
+// ════════════════════════════════════════════════════════════════════════════
+// SAY IT RIGHT — short technical cheat-sheet cards (global). Each card is a title,
+// a few key technical points (flows/ports in `backticks`) and one doc link. A card
+// shows on any phase whose title or tasks start a word with one of its keywords.
+// ════════════════════════════════════════════════════════════════════════════
+const SAY_SEED_VERSION=2;
+const SAY_SEED=[{"id": "say_proxy", "term": "Proxying (RDP & SSH)", "keywords": ["proxy", "proxied", "proxying", "launcher"], "points": ["No proxy: `User → Server :3389` (RDP) or `User → Server :22` (SSH). Direct connection, no middle man; the real credential goes to the user's machine.", "RDP proxied: `User → DE :3390 → Server :3389`. The user gets a one-time credential; the real password never leaves Delinea.", "RDP Gateway mode (RDP over HTTPS): `User → DE :8443`.", "SSH proxied: `User → DE (SSH proxy port) → Server :22`. The proxy port is set in Admin > Proxying.", "Proxy host: the Distributed Engine (Platform / Secret Server Cloud), or the Secret Server web node (on-prem only).", "RDP proxy needs .NET 4.7.2+, CredSSP, NTLMv2 and NLA, and doesn't work with the FIPS policy enabled.", "A dropped proxied session can't resume; the user relaunches from Delinea."], "doc": {"l": "RDP Proxy Configuration", "u": "https://docs.delinea.com/online-help/secret-server/networking/rdp-proxy/rdp-proxy-configuration/index.htm"}, "origin": "seed", "skipPkgs": []}, {"id": "say_rec", "term": "Session recording", "keywords": ["session recording", "recording", "session monitoring"], "points": ["Video: the launcher on the user's machine. No agent needed.", "Keystrokes: SSH via the SSH proxy; RDP via the RDP proxy or session connector.", "Process metadata, and recording sessions that didn't start from Delinea (including console): the ASRA agent on the target.", "If uploads stop being acknowledged, the engine ends the session rather than allow unrecorded activity.", "Remove 'View Secret Proxy Credentials' from roles that must be recorded; manual connections skip video."], "doc": {"l": "Session Recording Overview", "u": "https://docs.delinea.com/online-help/secret-server/session-recording/index.htm"}, "origin": "seed", "skipPkgs": []}, {"id": "say_fed", "term": "Federation / SSO", "keywords": ["federation", "federated", "sso", "saml", "oidc", "single sign", "identity provider", "entra", "okta"], "points": ["Flow: `User → Platform → IdP (Entra / Okta) → signed SAML or OIDC response → Platform`.", "Platform = service provider. The IdP authenticates the user, including its own MFA.", "SAML or OIDC: only one is needed. Use SAML if IdP-initiated sign-in (e.g. MyApps) is required.", "Required attributes: `sub`, `upn`, `email`. Don't use the UPN as `sub`; a UPN change creates a new account with no permissions.", "Group claims (`groups` in Entra) map users to Platform groups, which carry the roles.", "Using the AD Connector as well: set user mapping to Required to avoid duplicate users.", "Troubleshoot: Federation console > Start Debugging, then test from an incognito window."], "doc": {"l": "Federation Management", "u": "https://docs.delinea.com/online-help/delinea-platform/federation/fed-management.htm"}, "origin": "seed", "skipPkgs": []}, {"id": "say_conn", "term": "AD Connector vs Distributed Engine", "keywords": ["ad connector", "delinea connector", "platform connector", "connector service", "connector requirements", "directory services"], "points": ["AD Connector = identity: AD login to the Platform, user and group lookup, IWA, RADIUS.", "Distributed Engine = vault work: password changing, heartbeat, discovery, proxying.", "Both connect outbound only; nothing comes in from the cloud.", "'Site connector' is different again: the message queue (RabbitMQ / Service Bus) that engines pull work from.", "Once registered, any AD user can log in. Add a global 'Disallow Login' policy (Deny platform authentication, no rules) at the bottom of the stack.", "2+ connectors per forest, on separate servers, and not on a domain controller."], "doc": {"l": "AD Connector Best Practices", "u": "https://docs.delinea.com/online-help/delinea-platform/connector/best-practices.htm"}, "origin": "seed", "skipPkgs": []}, {"id": "say_idp", "term": "Identity policies & authentication profiles", "keywords": ["identity polic", "authentication polic", "authentication profile", "mfa", "multi-factor", "multi factor"], "points": ["Profile = which challenges. Policy = who (groups) and when (rules).", "Policies: the highest-ranked policy that applies to a user wins. Rules: top-down, first match wins, every condition must match.", "Rule conditions: IP range, identity cookie, day / date / time, OS, browser, user risk score.", "Defaults: idle timeout 15 min (max 720); 'Keep me logged in' 12 h (max 24).", "'Platform login via federation satisfies all MFA mechanisms' is ON by default.", "Profile pass-through duration only affects step-up MFA, not logins.", "Test on a small group from an incognito window. A Global assignment can lock everyone out."], "doc": {"l": "Identity Policies", "u": "https://docs.delinea.com/online-help/delinea-platform/authentication/auth-policies/index.htm"}, "origin": "seed", "skipPkgs": []}, {"id": "say_bg", "term": "Break-glass (cloudadmin)", "keywords": ["breakglass", "break glass", "break-glass", "cloudadmin", "cloud admin"], "points": ["`cloudadmin@<tenant>` is a local Platform account that still works when SSO, the IdP or the AD Connector is down.", "Give it its own policy (password + email MFA, no passthrough) and enable it only after testing.", "Its email must be a distribution list, never a personal mailbox.", "Have two working cloudadmin-level accounts before changing identity policies.", "Resilient Secrets replica: create a separate break-glass admin whose name doesn't collide with any source account."], "doc": {"l": "KB: Disallow Login policy", "u": "https://support.delinea.com/s/article/1786382823589"}, "origin": "seed", "skipPkgs": []}, {"id": "say_disc", "term": "Discovery", "keywords": ["discover"], "skipPkgs": ["pm_"], "points": ["Scan chain: OUs → computers → local accounts → dependencies (services, scheduled tasks, IIS app pools).", "Read-only until import. Results show as managed (already vaulted) or unmanaged.", "Discovery rules automate the import and password takeover.", "Runs through a site: `DE → DCs :389, :135 + RPC dynamic range`.", "One site per domain; a dedicated engine or site for discovery is recommended.", "The matcher runs after a discovery scan or every 5 h, so local accounts can import later than domain accounts.", "Windows Server 2016+: scheduled tasks are only found if the engine is on the same domain."], "doc": {"l": "Discovery Overview", "u": "https://docs.delinea.com/online-help/secret-server/discovery/understanding-discovery/discovery-overview/index.htm"}, "origin": "seed"}, {"id": "say_sites", "term": "Sites & Distributed Engines", "keywords": ["distributed engine", "site connector", "rabbitmq", "site"], "points": ["Site = the work queue for one network segment. Engines in the site pull work from it.", "Any engine can take any job, so every engine must reach every target in its site.", "2+ engines per site for HA.", "Cloud: `DE → Platform :443` (web sockets, default) or `:5671 / :5672` (AMQP).", "On-prem: `DE → RabbitMQ :5672` (`:5671` with TLS) plus the callback `DE → Secret Server :443`.", "RabbitMQ for production; MemoryMQ for PoCs only. Don't install a DE on the Secret Server web server.", "New engines must be activated before they receive work."], "doc": {"l": "Distributed Engine Overview", "u": "https://docs.delinea.com/online-help/secret-server/networking/distributed-engines/de-overview/de-overview.htm"}, "origin": "seed", "skipPkgs": []}, {"id": "say_hb", "term": "Heartbeat vs RPC", "keywords": ["heartbeat", "password chang", "rpc", "rotat"], "points": ["Heartbeat = checks the stored password still works. Changes nothing.", "RPC = changes the password on the target, then updates its dependencies.", "Both run through the secret's site, so the engines must reach the target.", "A failed heartbeat usually means the password was changed outside Delinea.", "Settings at secret policy level apply to every secret on that policy.", "The RPC privileged account must be vaulted and have the correct AD permissions."], "doc": {"l": "Distributed Engine Overview", "u": "https://docs.delinea.com/online-help/secret-server/networking/distributed-engines/de-overview/de-overview.htm"}, "origin": "seed", "skipPkgs": []}];
+let sayEditId=null,sayEditCtx='lib',sayQuery='';
+function sayRerender(){renderSay();if(typeof renderDashboard==='function')renderDashboard()}
+function sayStore(){if(!ST.sayCards||typeof ST.sayCards!=='object')ST.sayCards={};return ST.sayCards}
+function sayNormalize(c){
+  // v31 cards had many fields; keep only title, points, one doc link, keywords, skipPkgs
+  const pts=[];if(c.oneLiner)pts.push(c.oneLiner);(c.points||[]).forEach(p=>pts.push(p));
+  const doc=c.doc||((c.sources||[])[0])||null;
+  return {id:c.id,term:c.term||'Untitled',points:pts,doc:doc&&doc.u?{l:doc.l||doc.u,u:doc.u}:null,keywords:c.keywords||[],skipPkgs:c.skipPkgs||[],pins:c.pins||[],hides:c.hides||[],origin:c.origin||'user'};
+}
+function saySeed(){
+  const C=sayStore();
+  const v=ST.saySeedV||0;
+  if(v>=SAY_SEED_VERSION)return;
+  if(v===1){
+    // v31 → v32: unedited seed drafts are replaced by the new short cards; anything the user edited/added is converted
+    Object.keys(C).forEach(id=>{const c=C[id];
+      if(c.origin==='seed'&&c.reviewed===false)delete C[id];
+      else C[id]=sayNormalize(c);});
+  }
+  delete ST.stumbles;
+  SAY_SEED.forEach(c=>{if(!C[c.id])C[c.id]=JSON.parse(JSON.stringify(c))});
+  ST.saySeedV=SAY_SEED_VERSION;save();
+}
+function sayFmt(t){return escHtml(t||'').replace(/`([^`]+)`/g,'<code>$1</code>')}
+function sayCardsForPhase(pkgKey,ph){
+  const C=sayStore();
+  const text=((ph.title||'')+' '+(ph.tasks||[]).map(t=>t.t).join(' '));
+  // Keywords match at the START of a word ("discover" matches "Discovery", "site" does not match "requisites")
+  const hit=k=>{k=String(k||'').trim();if(!k)return false;return new RegExp('(^|[^a-z0-9])'+k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'i').test(text)};
+  const skip=c=>(c.skipPkgs||[]).some(p=>p&&String(pkgKey).toLowerCase().startsWith(String(p).toLowerCase()));
+  const key=pkgKey+'|'+ph.id;
+  return Object.values(C).filter(c=>{
+    if((c.hides||[]).includes(key))return false;
+    if((c.pins||[]).includes(key))return true;
+    return !skip(c)&&(c.keywords||[]).some(hit);
+  }).sort((a,b)=>a.term.localeCompare(b.term));
+}
+function sayIsPinned(c,pkgKey,phId){return (c.pins||[]).includes(pkgKey+'|'+phId)}
+function langAdd(pkgKey,phId,id){const c=sayStore()[id];if(!c)return;const k=pkgKey+'|'+phId;
+  c.hides=(c.hides||[]).filter(x=>x!==k);
+  const ph=(allPkgs()[pkgKey]?.phases||[]).find(p=>p.id===phId);
+  if(!ph||!sayCardsForPhase(pkgKey,ph).includes(c))c.pins=[...(c.pins||[]).filter(x=>x!==k),k];
+  save();renderDashboard()}
+function langRemove(pkgKey,phId,id){const c=sayStore()[id];if(!c)return;const k=pkgKey+'|'+phId;
+  if((c.pins||[]).includes(k))c.pins=c.pins.filter(x=>x!==k);
+  const ph=(allPkgs()[pkgKey]?.phases||[]).find(p=>p.id===phId);
+  if(ph&&sayCardsForPhase(pkgKey,ph).includes(c))c.hides=[...(c.hides||[]),k];
+  save();renderDashboard()}
+function langNew(pkgKey,phId){const C=sayStore();const id='say'+Date.now().toString(36);
+  C[id]={id,term:'New card',points:[],doc:null,keywords:[],skipPkgs:[],pins:[pkgKey+'|'+phId],hides:[],origin:'user'};
+  sayEditId=id;sayEditCtx='ph';save();renderDashboard()}
+function renderLanguageTab(tc,pkgKey,ph){
+  const cards=sayCardsForPhase(pkgKey,ph);
+  let h='<div class="lang-intro">Key technical points for this phase — shared across every project. Edits here update the card everywhere.</div>';
+  if(!cards.length)h+='<div class="empty-state" style="padding:18px">No language cards for this phase yet — add one below.</div>';
+  cards.forEach(c=>{
+    if(c.id===sayEditId&&sayEditCtx==='ph'){h+='<div class="lang-card editing">'+sayEditForm(c)+'</div>';return}
+    const pinned=sayIsPinned(c,pkgKey,ph.id);
+    h+='<div class="lang-card"><div class="say-card-top"><span class="lib-name">'+escHtml(c.term)+'</span>'
+      +(pinned?'<span class="lang-pin" title="Added to this phase by hand">added</span>':'')
+      +'<span class="lib-acts"><button class="ko-mini" title="Edit card (all phases)" onclick="sayEdit(\''+c.id+'\',\'ph\')">✎</button>'
+      +'<button class="ko-mini danger" title="Remove from this phase only" onclick="langRemove(\''+pkgKey+'\',\''+ph.id+'\',\''+c.id+'\')">✕</button></span></div>'
+      +sayCardBody(c)+'</div>';
+  });
+  const others=Object.values(sayStore()).filter(c=>!cards.includes(c)).sort((a,b)=>a.term.localeCompare(b.term));
+  h+='<div class="lang-foot">';
+  if(others.length){h+='<select class="ko-input" onchange="if(this.value)langAdd(\''+pkgKey+'\',\''+ph.id+'\',this.value)"><option value="">+ Add an existing card to this phase…</option>'
+    +others.map(c=>'<option value="'+escHtml(c.id)+'">'+escHtml(c.term)+'</option>').join('')+'</select>'}
+  h+='<button class="btn sm" onclick="langNew(\''+pkgKey+'\',\''+ph.id+'\')">+ New card</button></div>';
+  tc.innerHTML=h;
+}
+function sayPhaseUsage(c){
+  const pk=allPkgs();let n=0;
+  Object.keys(pk).forEach(k=>(pk[k].phases||[]).forEach(ph=>{if(sayCardsForPhase(k,ph).includes(c))n++}));
+  return n;
+}
+function sayCardBody(c){
+  let h='<ul class="say-pts">'+(c.points||[]).map(p=>'<li>'+sayFmt(p)+'</li>').join('')+'</ul>';
+  if(c.doc&&c.doc.u)h+='<a class="say-doc" href="'+escHtml(safeUrl(c.doc.u))+'" target="_blank" rel="noopener">📄 '+escHtml(c.doc.l||'Documentation')+' ↗</a>';
+  return h;
+}
+function sayClose(){document.getElementById('say-modal').classList.add('hidden')}
+function sayOpenCard(id){
+  const c=sayStore()[id];if(!c)return;
+  document.getElementById('say-modal-body').innerHTML='<div class="say-modal-top"><div class="modal-title" style="margin:0">'+escHtml(c.term)+'</div>'
+    +'<button class="ko-mini" style="margin-left:auto" title="Close" onclick="sayClose()">✕</button></div>'+sayCardBody(c);
+  document.getElementById('say-modal').classList.remove('hidden');
+}
+function saySearch(v){sayQuery=v;renderSay()}
+function sayNew(){const C=sayStore();const id='say'+Date.now().toString(36);C[id]={id,term:'New card',points:[],doc:null,keywords:[],skipPkgs:[],origin:'user'};sayEditId=id;sayEditCtx='lib';sayQuery='';save();renderSay()}
+function sayEdit(id,ctx){sayEditId=id;sayEditCtx=ctx||'lib';sayRerender()}
+function sayCancel(){const c=sayStore()[sayEditId];if(c&&c.origin==='user'&&c.term==='New card'&&!c.points.length)delete ST.sayCards[sayEditId];sayEditId=null;save();sayRerender()}
+function sayDel(id){const c=sayStore()[id];if(!c)return;if(!confirm('Delete the card “'+c.term+'”?'))return;delete ST.sayCards[id];if(sayEditId===id)sayEditId=null;save();sayRerender()}
+function saySave(id){
+  const c=sayStore()[id];if(!c)return;const g=k=>document.getElementById('say-'+k+'-'+id).value;
+  c.term=g('term').trim()||'Untitled';
+  c.points=g('pts').split('\n').map(x=>x.trim()).filter(Boolean);
+  const dl=g('docl').trim(),du=g('docu').trim();c.doc=du?{l:dl||du,u:du}:null;
+  c.keywords=g('kw').split(',').map(x=>x.trim().toLowerCase()).filter(Boolean);
+  c.skipPkgs=g('skip').split(',').map(x=>x.trim()).filter(Boolean);
+  sayEditId=null;save();sayRerender();showToast('Card saved');
+}
+function sayEditForm(c){
+  return ''
+    +'<label class="say-lbl">Title</label><input class="ko-input" id="say-term-'+c.id+'" value="'+escHtml(c.term)+'">'
+        +'<label class="say-lbl">Key points — one per line. Wrap flows and ports in `backticks`, e.g. `User → DE :3390 → Server :3389`</label>'
+        +'<textarea class="ko-input" id="say-pts-'+c.id+'" rows="'+Math.max(5,(c.points||[]).length+1)+'">'+escHtml((c.points||[]).join('\n'))+'</textarea>'
+        +'<div class="say-doc-row"><div><label class="say-lbl">Doc link label</label><input class="ko-input" id="say-docl-'+c.id+'" value="'+escHtml(c.doc?c.doc.l:'')+'" placeholder="e.g. RDP Proxy Configuration"></div>'
+        +'<div><label class="say-lbl">Doc link URL</label><input class="ko-input" id="say-docu-'+c.id+'" value="'+escHtml(c.doc?c.doc.u:'')+'" placeholder="https://docs.delinea.com/…"></div></div>'
+        +'<label class="say-lbl">Show on phases containing — comma-separated keywords (matched at the start of a word in the phase title or tasks)</label><input class="ko-input" id="say-kw-'+c.id+'" value="'+escHtml((c.keywords||[]).join(', '))+'">'
+        +'<label class="say-lbl">Hide on packages — optional package keys or prefixes, e.g. pm_ for the Privilege Manager packages</label><input class="ko-input" id="say-skip-'+c.id+'" value="'+escHtml((c.skipPkgs||[]).join(', '))+'">'
+        +'<div style="display:flex;gap:7px;margin-top:10px"><button class="btn sm primary" onclick="saySave(\''+c.id+'\')">✓ Save</button><button class="btn sm" onclick="sayCancel()">Cancel</button></div>';
+}
+function renderSay(){
+  const el=document.getElementById('say-content');if(!el)return;
+  const C=sayStore();
+  const q=sayQuery.trim().toLowerCase();
+  let cards=Object.values(C).sort((a,b)=>a.term.localeCompare(b.term));
+  if(q)cards=cards.filter(c=>(c.term+' '+(c.points||[]).join(' ')).toLowerCase().includes(q));
+  let h='<div class="say-cards-hd"><input class="ko-input" style="max-width:380px" placeholder="Search cards…" value="'+escHtml(sayQuery)+'" oninput="saySearch(this.value)">'
+    +'<span class="lib-stats" style="margin:0">'+Object.keys(C).length+' cards</span></div>';
+  if(!cards.length)h+='<div class="empty-state" style="padding:24px">'+(q?'No cards match.':'No cards yet.')+'</div>';
+  cards.forEach(c=>{
+    if(c.id===sayEditId&&sayEditCtx==='lib'){
+      h+='<div class="say-card editing">'+sayEditForm(c)+'</div>';
+      return;
+    }
+    const n=sayPhaseUsage(c);
+    h+='<div class="say-card"><div class="say-card-top"><span class="lib-name">'+escHtml(c.term)+'</span>'
+      +'<span class="lib-use" title="Number of package phases this card appears on">'+n+' phase'+(n===1?'':'s')+'</span>'
+      +'<span class="lib-acts"><button class="ko-mini" title="Edit" onclick="sayEdit(\''+c.id+'\')">✎</button>'
+      +'<button class="ko-mini danger" title="Delete" onclick="sayDel(\''+c.id+'\')">✕</button></span></div>'
+      +sayCardBody(c)+'</div>';
+  });
+  el.innerHTML=h;
+}
+
+// ── Customers & Hours — Salesforce PSA hours, imported from a weekly file (never stored in the HTML) ──
+let hrsUI={showClosed:true,open:{}};
+function hrsNum(v){v=Number(v);return isFinite(v)?v:0}
+function hrsDate(s){if(!s||!/^\d{4}-\d{2}-\d{2}/.test(String(s)))return null;const d=new Date(String(s).slice(0,10)+'T00:00:00');return isNaN(d)?null:d}
+function hrsToday(){const d=new Date();d.setHours(0,0,0,0);return d}
+function hrsDays(a,b){return Math.round((b-a)/864e5)}
+function hrsFmtH(n){n=Math.round(n*10)/10;return (Number.isInteger(n)?n:n.toFixed(1))+' h'}
+function hrsFmtD(d){return d?d.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'2-digit'}):'—'}
+function hrsCleanPkg(s){return String(s||'').replace(/\s+/g,' ').trim()}
+// Accepts the dashboard's own file ({type:'delinea-sf-hours'}) or a raw Salesforce SOQL result on pse__Proj__c
+function hrsParse(data){
+  if(!data||typeof data!=='object')throw new Error('Not a JSON object');
+  let list,pulledAt=data.pulledAt||new Date().toISOString(),source=data.source||'Salesforce PSA';
+  if(data.type==='delinea-sf-hours'&&Array.isArray(data.projects))list=data.projects;
+  else if(Array.isArray(data.records)&&data.records.length&&'pse__Planned_Hours__c' in data.records[0]){
+    list=data.records.map(r=>{const parts=String(r.Name||'').split(' | ').map(hrsCleanPkg);return{
+      id:r.Id,pr:parts.find(p=>/^PR-\d+/.test(p))||'',customer:(r.pse__Account__r&&r.pse__Account__r.Name)||parts[0]||'',
+      pkg:parts[1]||'',stage:r.pse__Stage__c||'',active:!!r.pse__Is_Active__c,start:r.pse__Start_Date__c,end:r.pse__End_Date__c,
+      purchased:r.pse__Planned_Hours__c,used:r.Total_Hours_Used__c,billable:hrsNum(r.pse__Billable_Internal_Hours__c)+hrsNum(r.pse__Billable_External_Hours__c),
+      nonBillable:r.pse__Non_Billable_Internal_Hours__c,credited:r.pse__Credited_Non_Billable_Internal_Hours__c,remaining:r.Billable_Hours_Remaining__c,
+      firstTime:r.Date_First_Value_Delivered__c,lastTime:r.Date_of_Last_Timecard__c,pm:(r.pse__Project_Manager__r&&r.pse__Project_Manager__r.Name)||''}});
+  } else throw new Error('This isn’t a Salesforce hours file');
+  const projects=list.map((p,i)=>({
+    id:String(p.id||('row'+i)),pr:String(p.pr||''),customer:String(p.customer||'Unknown customer'),pkg:hrsCleanPkg(p.pkg)||'Other',
+    stage:String(p.stage||''),active:p.active!==false,start:p.start||null,end:p.end||null,
+    purchased:hrsNum(p.purchased),used:hrsNum(p.used),billable:hrsNum(p.billable),nonBillable:hrsNum(p.nonBillable),
+    credited:hrsNum(p.credited),remaining:hrsNum(p.remaining),firstTime:p.firstTime||null,lastTime:p.lastTime||null,pm:String(p.pm||'')
+  }));
+  return {pulledAt:String(pulledAt),source:String(source),importedAt:new Date().toISOString(),projects};
+}
+function hrsImportClick(){document.getElementById('hrs-file').click()}
+function hrsImportFile(inp){
+  const f=inp.files&&inp.files[0];if(!f)return;
+  const rd=new FileReader();
+  rd.onload=()=>{
+    try{const d=hrsParse(JSON.parse(rd.result));ST.sfHours=d;save();renderHours();showToast('Imported '+d.projects.length+' projects from Salesforce')}
+    catch(e){alert('Could not import: '+e.message)}
+    inp.value='';
+  };
+  rd.readAsText(f);
+}
+function hrsClear(){if(!confirm('Remove the imported Salesforce hours from this browser?'))return;delete ST.sfHours;save();renderHours()}
+function hrsToggleClosed(){hrsUI.showClosed=!hrsUI.showClosed;renderHours()}
+function hrsToggleCust(k){hrsUI.open[k]=!hrsUI.open[k];renderHours()}
+// Per-project derived figures
+function hrsCalc(p){
+  const today=hrsToday(),end=hrsDate(p.end),first=hrsDate(p.firstTime),last=hrsDate(p.lastTime);
+  const consumed=Math.max(0,p.purchased-p.remaining);
+  const pct=p.purchased>0?consumed/p.purchased*100:0;
+  const over=Math.max(0,p.used-p.purchased);
+  const daysToEnd=end?hrsDays(today,end):null;
+  let rate=null,weeks=null,runOut=null,leftAtExpiry=null,early=false;
+  if(p.active&&first&&p.billable>0){
+    weeks=Math.max(1,hrsDays(first,today)/7);
+    if(weeks<2)early=true;
+    rate=p.billable/weeks;
+    if(rate>0&&p.remaining>0){runOut=new Date(today.getTime()+p.remaining/rate*7*864e5);
+      if(daysToEnd!==null)leftAtExpiry=p.remaining-rate*Math.max(0,daysToEnd)/7}
+  }
+  const flags=[];
+  if(p.active){
+    if(p.purchased>0&&p.remaining<=0)flags.push(['crit','No hours left']);
+    else if(p.purchased>0&&p.remaining/p.purchased<=0.2)flags.push(['warn','Low hours']);
+    if(daysToEnd!==null&&daysToEnd<0)flags.push(['crit','Expired']);
+    else if(daysToEnd!==null&&daysToEnd<=45&&p.remaining>0)flags.push(['warn','Expires in '+daysToEnd+' d']);
+    if(last&&hrsDays(last,today)>28&&p.remaining>0)flags.push(['mute','No time for '+Math.floor(hrsDays(last,today)/7)+' wks']);
+    if(!last&&p.used===0)flags.push(['mute','Not started']);
+    if(/hold/i.test(p.stage))flags.push(['mute','On hold']);
+  }
+  if(over>0)flags.push(['crit','Over by '+hrsFmtH(over)]);
+  return {consumed,pct,over,daysToEnd,rate,weeks,runOut,leftAtExpiry,early,flags,end,last};
+}
+function hrsBar(p,c){
+  const cls=c.pct>=100?'crit':c.pct>=80?'warn':'';
+  const w=Math.min(100,c.pct);
+  return '<div class="hrs-bar" title="'+hrsFmtH(c.consumed)+' of '+hrsFmtH(p.purchased)+' purchased used"><div class="hrs-fill '+cls+'" style="width:'+w.toFixed(1)+'%"></div></div>';
+}
+function hrsStats(ps){
+  const act=ps.filter(p=>p.active),cl=ps.filter(p=>!p.active);
+  const sum=(a,k)=>a.reduce((s,p)=>s+p[k],0);
+  const withTime=ps.filter(p=>p.used>0);
+  const overs=ps.filter(p=>p.used>p.purchased&&p.purchased>0);
+  const rates=act.map(p=>hrsCalc(p)).filter(c=>c.rate!==null&&!c.early).map(c=>c.rate);
+  const actPurch=act.filter(p=>p.purchased>0);
+  return {
+    act,cl,purchased:sum(act,'purchased'),remaining:sum(act,'remaining'),used:sum(act,'used'),
+    consumed:actPurch.reduce((s,p)=>s+Math.max(0,p.purchased-p.remaining),0),
+    avgPct:actPurch.length?actPurch.reduce((s,p)=>s+Math.max(0,p.purchased-p.remaining)/p.purchased*100,0)/actPurch.length:0,
+    credited:sum(ps,'credited'),creditedAct:sum(act,'credited'),overs,withTime,
+    avgOverPct:overs.length?overs.reduce((s,p)=>s+(p.used-p.purchased)/p.purchased*100,0)/overs.length:0,
+    avgRate:rates.length?rates.reduce((a,b)=>a+b,0)/rates.length:null,rateN:rates.length
+  };
+}
+function hrsByPackage(ps){
+  const g={};
+  ps.forEach(p=>{(g[p.pkg]=g[p.pkg]||[]).push(p)});
+  return Object.keys(g).sort().map(k=>{
+    const a=g[k],cl=a.filter(p=>!p.active),act=a.filter(p=>p.active);
+    const avg=(arr,f)=>arr.length?arr.reduce((s,p)=>s+f(p),0)/arr.length:null;
+    return {pkg:k,n:a.length,nAct:act.length,nCl:cl.length,
+      sold:avg(a,p=>p.purchased),
+      usedClosed:avg(cl,p=>p.used),
+      pctActive:avg(act.filter(p=>p.purchased>0),p=>Math.max(0,p.purchased-p.remaining)/p.purchased*100),
+      overN:a.filter(p=>p.used>p.purchased&&p.purchased>0).length,
+      credited:a.reduce((s,p)=>s+p.credited,0)};
+  });
+}
+function renderHours(){
+  const el=document.getElementById('hrs-content');if(!el)return;
+  const D=ST.sfHours;
+  const meta=document.getElementById('hrs-meta');
+  const clr=document.getElementById('hrs-clear');
+  if(!D||!Array.isArray(D.projects)||!D.projects.length){
+    if(meta)meta.textContent='';if(clr)clr.style.display='none';
+    el.innerHTML='<div class="empty-state"><div style="font-size:15px;font-weight:600;margin-bottom:6px;color:var(--text)">No Salesforce hours imported yet</div>'
+      +'Import the weekly <b>Salesforce_Hours_YYYY-MM-DD.json</b> file. It stays in this browser (and your backups) only — never commit it to GitHub.'
+      +'<div style="margin-top:14px"><button class="btn primary" onclick="hrsImportClick()">⤓ Import hours file</button></div></div>';
+    return;
+  }
+  if(clr)clr.style.display='';
+  const pulled=new Date(D.pulledAt),age=isNaN(pulled)?null:hrsDays(pulled,new Date());
+  if(meta)meta.innerHTML='Pulled '+escHtml(isNaN(pulled)?'—':pulled.toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}))
+    +(age!==null&&age>8?' <span class="hrs-flag warn">'+age+' days old — weekly file due</span>':'');
+  const ps=D.projects;
+  const S=hrsStats(ps);
+  let h='';
+  // ── Totals ──
+  h+='<div class="stats-grid hrs-stats">'
+    +'<div class="stat-card"><div class="stat-n">'+hrsFmtH(S.purchased)+'</div><div class="stat-l">Purchased · '+S.act.length+' active projects</div></div>'
+    +'<div class="stat-card"><div class="stat-n">'+hrsFmtH(S.consumed)+'</div><div class="stat-l">Used against purchase</div></div>'
+    +'<div class="stat-card"><div class="stat-n">'+hrsFmtH(S.remaining)+'</div><div class="stat-l">Remaining</div></div>'
+    +'<div class="stat-card"><div class="stat-n">'+Math.round(S.avgPct)+'%</div><div class="stat-l">Avg % used per project</div></div>'
+    +'<div class="stat-card"><div class="stat-n">'+(S.avgRate===null?'—':hrsFmtH(S.avgRate))+'</div><div class="stat-l">Avg burn / week'+(S.rateN?' ('+S.rateN+' projects)':'')+'</div></div>'
+    +'</div>';
+  // ── Overrun & credited ──
+  h+='<div class="hrs-note"><b>Overruns:</b> '+S.overs.length+' of '+S.withTime.length+' projects with time logged went over purchased hours'
+    +(S.overs.length?' (avg '+Math.round(S.avgOverPct)+'% over: '+S.overs.map(p=>escHtml(p.customer)+' '+hrsFmtH(p.used).replace(' h','')+'/'+hrsFmtH(p.purchased)).join(', ')+')':'')
+    +' · <b>Credited:</b> '+hrsFmtH(S.credited)+' in total ('+hrsFmtH(S.creditedAct)+' on active projects)</div>';
+  // ── Customers ──
+  const cust={};ps.forEach(p=>{if(!hrsUI.showClosed&&!p.active)return;(cust[p.customer]=cust[p.customer]||[]).push(p)});
+  h+='<div class="hrs-sec-hd"><span class="hrs-sec">Customers ('+Object.keys(cust).length+')</span>'
+    +'<label class="hrs-chk"><input type="checkbox" '+(hrsUI.showClosed?'checked':'')+' onchange="hrsToggleClosed()"> Show closed projects</label></div>';
+  h+='<div class="hrs-list">';
+  Object.keys(cust).sort((a,b)=>a.localeCompare(b)).forEach(name=>{
+    const a=cust[name],act=a.filter(p=>p.active);
+    const purch=act.reduce((s,p)=>s+p.purchased,0),rem=act.reduce((s,p)=>s+p.remaining,0);
+    const cons=Math.max(0,purch-rem),pct=purch?cons/purch*100:0;
+    const calcs=a.map(hrsCalc);
+    const worst=calcs.flatMap(c=>c.flags).some(f=>f[0]==='crit')?'crit':calcs.flatMap(c=>c.flags).some(f=>f[0]==='warn')?'warn':'';
+    const open=!!hrsUI.open[name];
+    const key=escHtml(JSON.stringify(name)).replace(/'/g,'&#39;');
+    h+='<div class="hrs-cust'+(act.length?'':' closed')+'">'
+      +'<div class="hrs-cust-row" onclick="hrsToggleCust('+key+')">'
+      +'<span class="hrs-chev'+(open?' open':'')+'">▸</span>'
+      +'<span class="hrs-cust-name">'+escHtml(name)+(worst?'<span class="hrs-dot '+worst+'"></span>':'')+'</span>'
+      +'<span class="hrs-cust-meta">'+a.length+' project'+(a.length===1?'':'s')+(act.length<a.length?' · '+(a.length-act.length)+' closed':'')+'</span>'
+      +(act.length?'<span class="hrs-cust-bar">'+hrsBar({purchased:purch},{pct,consumed:cons})+'</span><span class="hrs-cust-num">'+hrsFmtH(rem)+' left of '+hrsFmtH(purch)+'</span>'
+        :'<span class="hrs-cust-bar"></span><span class="hrs-cust-num">Closed</span>')
+      +'</div>';
+    if(open){
+      h+='<div class="hrs-proj-wrap"><table class="hrs-tbl"><thead><tr><th>Package</th><th>Stage</th><th>Used</th><th class="r">Left</th><th class="r">Expiry</th><th class="r">Last time</th><th class="r">Burn</th><th>Projection</th></tr></thead><tbody>';
+      a.slice().sort((x,y)=>(y.active-x.active)||x.pkg.localeCompare(y.pkg)).forEach(p=>{
+        const c=hrsCalc(p);
+        let proj='—';
+        if(!p.active)proj='<span class="hrs-mute">Closed</span>';
+        else if(p.remaining<=0)proj='<span class="hrs-crit-t">Hours used up</span>';
+        else if(c.rate===null)proj='<span class="hrs-mute">No billable time yet</span>';
+        else if(c.early)proj='<span class="hrs-mute">Too early to tell</span>';
+        else if(c.leftAtExpiry!==null&&c.leftAtExpiry>0.5)proj='<span class="hrs-warn-t">~'+hrsFmtH(c.leftAtExpiry)+' unused at expiry</span>';
+        else if(c.runOut)proj='Runs out ~'+hrsFmtD(c.runOut)+(c.end&&c.runOut<c.end?' <span class="hrs-mute">(before expiry)</span>':'');
+        h+='<tr class="'+(p.active?'':'closed')+'">'
+          +'<td><div class="hrs-pkg">'+escHtml(p.pkg)+'</div><div class="hrs-sub">'+escHtml(p.pr)+(p.pm?' · PM '+escHtml(p.pm):'')+'</div>'
+          +(c.flags.length?'<div class="hrs-flags">'+c.flags.map(f=>'<span class="hrs-flag '+f[0]+'">'+escHtml(f[1])+'</span>').join('')+'</div>':'')+'</td>'
+          +'<td>'+escHtml(p.stage)+'</td>'
+          +'<td style="min-width:150px">'+hrsBar(p,c)+'<div class="hrs-sub">'+hrsFmtH(p.used)+' of '+hrsFmtH(p.purchased)+(p.credited?' · '+hrsFmtH(p.credited)+' credited':'')+'</div></td>'
+          +'<td class="r"><b>'+hrsFmtH(p.remaining)+'</b></td>'
+          +'<td class="r">'+hrsFmtD(c.end)+(p.active&&c.daysToEnd!==null?'<div class="hrs-sub">'+(c.daysToEnd<0?Math.abs(c.daysToEnd)+' d ago':c.daysToEnd+' d')+'</div>':'')+'</td>'
+          +'<td class="r">'+hrsFmtD(c.last)+'</td>'
+          +'<td class="r">'+(c.rate===null?'—':hrsFmtH(c.rate)+'/wk')+'</td>'
+          +'<td>'+proj+'</td></tr>';
+      });
+      h+='</tbody></table></div>';
+    }
+    h+='</div>';
+  });
+  h+='</div>';
+  // ── By package ──
+  const P=hrsByPackage(ps);
+  h+='<div class="hrs-sec-hd" style="margin-top:22px"><span class="hrs-sec">Averages by package</span><span class="hrs-mute" style="font-size:11.5px">Closed projects show what the package actually took; active projects show how far through they are.</span></div>';
+  h+='<div class="hrs-proj-wrap"><table class="hrs-tbl"><thead><tr><th>Package</th><th class="r">Projects</th><th class="r">Avg sold</th><th class="r">Avg used (closed)</th><th class="r">Avg % used (active)</th><th class="r">Overruns</th><th class="r">Credited</th></tr></thead><tbody>';
+  P.forEach(r=>{
+    h+='<tr><td class="hrs-pkg">'+escHtml(r.pkg)+'</td><td class="r">'+r.n+(r.nCl?' <span class="hrs-mute">('+r.nCl+' closed)</span>':'')+'</td>'
+      +'<td class="r">'+(r.sold===null?'—':hrsFmtH(r.sold))+'</td>'
+      +'<td class="r">'+(r.usedClosed===null?'<span class="hrs-mute">—</span>':'<b>'+hrsFmtH(r.usedClosed)+'</b>')+'</td>'
+      +'<td class="r">'+(r.pctActive===null?'—':Math.round(r.pctActive)+'%')+'</td>'
+      +'<td class="r">'+(r.overN?'<span class="hrs-crit-t">'+r.overN+'</span>':'0')+'</td>'
+      +'<td class="r">'+(r.credited?hrsFmtH(r.credited):'—')+'</td></tr>';
+  });
+  h+='</tbody></table></div>';
+  h+='<div class="hrs-foot">“Used” is Salesforce Total Hours Used (billable + non-billable + credited). “Left” is Billable Hours Remaining, so credited hours don’t reduce it. Burn = billable hours per week since the first billable timecard; projections need 2+ weeks of time.</div>';
+  el.innerHTML=h;
+}
+
 // ── Project CRUD ──
 function projProgress(proj){
   ensureProjShape(proj);
@@ -1782,7 +2235,9 @@ function exportData(){
     talkGlobal:ST.talkGlobal,
     covGlobal:ST.covGlobal,
     uiTheme:ST.uiTheme,
-    onenoteLink:ST.onenoteLink
+    onenoteLink:ST.onenoteLink,
+    sayCards:ST.sayCards,saySeedV:ST.saySeedV,
+    sfHours:ST.sfHours
   };
   const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});
   const url=URL.createObjectURL(blob);
@@ -1816,6 +2271,7 @@ function importData(e){
   reader.onload=ev=>{
     try{
       const data=JSON.parse(ev.target.result);
+      if(data.type==='delinea-sf-hours'){ST.sfHours=hrsParse(data);save();showView('hours');showToast('That was a Salesforce hours file. Imported it into Customers & Hours');e.target.value='';return}
       if(data.userPkgs)ST.userPkgs={...ST.userPkgs,...data.userPkgs};
       if(data.prereqs)ST.prereqs=data.prereqs;
       if(Array.isArray(data.toolbox))ST.toolbox=data.toolbox;
@@ -1824,6 +2280,9 @@ function importData(e){
       if(data.notesGlobal)ST.notesGlobal=data.notesGlobal;
       if(data.talkGlobal)ST.talkGlobal=data.talkGlobal;
       if(data.covGlobal)ST.covGlobal=data.covGlobal;
+      if(data.sayCards)ST.sayCards=data.sayCards;
+      if(data.saySeedV)ST.saySeedV=data.saySeedV;
+      if(data.sfHours&&Array.isArray(data.sfHours.projects))ST.sfHours=data.sfHours;
       if(data.uiTheme){ST.uiTheme=data.uiTheme;try{localStorage.setItem('delinea_theme',data.uiTheme)}catch(e){};applyTheme(data.uiTheme)}
       if(data.onenoteLink){const l=parseOneNoteLink((data.onenoteLink.web||'')+' '+(data.onenoteLink.desk||''));if(l)ST.onenoteLink=l}
       if(data.projects){
@@ -1849,6 +2308,7 @@ function importData(e){
       migrateSharedKnowledge(); // lift knowledge out of older per-project backups
       mergeSharedCoverage();
       migrateRefTopics();
+      saySeed();
       save();renderAll();showToast('Backup imported successfully');
     }catch(err){alert('Could not read backup file. Make sure it is a valid Delinea PS backup.')}
   };
@@ -2143,6 +2603,8 @@ function showView(v){
   if(v==='prereqs')renderPrereqs();
   if(v==='toolbox')renderToolbox();
   if(v==='library')renderLibrary();
+  if(v==='say')renderSay();
+  if(v==='hours')renderHours();
   if(v==='overview')renderOverview();
   // Breadcrumb only makes sense on the project dashboard
   const crumb=document.getElementById('tb-crumb');
@@ -2394,6 +2856,8 @@ function renderAll(){
   if(currentView==='prereqs')renderPrereqs();
   if(currentView==='toolbox')renderToolbox();
   if(currentView==='library')renderLibrary();
+  if(currentView==='say')renderSay();
+  if(currentView==='hours')renderHours();
   if(currentView==='overview')renderOverview();
 }
 
@@ -2755,7 +3219,8 @@ function renderDashboard(){
       tabs.innerHTML=`
         <div class="tab${activeTab==='tasks'?' on':''}" onclick="setTab('${pkgKey}','${ph.id}','tasks')">Tasks</div>
         <div class="tab${activeTab==='cov'?' on':''}" onclick="setTab('${pkgKey}','${ph.id}','cov')">Coverage${(()=>{const o=covOutstanding(pkgKey,ph.id);return o?'<span class="cov-badge">'+o+'</span>':''})()}</div>
-        <div class="tab${activeTab==='ref'?' on':''}" onclick="setTab('${pkgKey}','${ph.id}','ref')">Reference</div>`;
+        <div class="tab${activeTab==='ref'?' on':''}" onclick="setTab('${pkgKey}','${ph.id}','ref')">Reference</div>
+        <div class="tab${activeTab==='lang'?' on':''}" onclick="setTab('${pkgKey}','${ph.id}','lang')">💬 Language${(()=>{const n=sayCardsForPhase(pkgKey,ph).length;return n?'<span class="lang-badge">'+n+'</span>':''})()}</div>`;
       body.appendChild(tabs);
 
       // ── TASKS TAB ──
@@ -2793,6 +3258,12 @@ function renderDashboard(){
           }
           tc.appendChild(row);
         });
+        // ── "Say it right" — technical cheat-sheet cards relevant to this phase ──
+        const sayCards=sayCardsForPhase(pkgKey,ph);
+        const sayWrap=document.createElement('div');sayWrap.className='say-strip';
+        let sH='<span class="say-strip-lbl" style="cursor:pointer" title="Open the Language tab" onclick="setTab(\''+pkgKey+'\',\''+ph.id+'\',\'lang\')">💬 Say it right</span>';
+        sayCards.forEach(c=>{sH+='<button class="say-chip" title="Show the key points" onclick="sayOpenCard(\''+c.id+'\')">'+escHtml(c.term)+'</button>'});
+        if(sayCards.length){sayWrap.innerHTML=sH;tc.appendChild(sayWrap)}
         // ── "Cover with the customer" — global demo/talking points for this phase ──
         const tpts=talkFor(pkgKey,ph.id);
         const tpWrap=document.createElement('div');
@@ -2820,6 +3291,11 @@ function renderDashboard(){
       else if(activeTab==='cov'){
         const tc=document.createElement('div');tc.className='tab-content';
         renderCoverageTab(tc,pkgKey,ph.id);
+        body.appendChild(tc);
+      }
+      else if(activeTab==='lang'){
+        const tc=document.createElement('div');tc.className='tc on lang-tab';
+        renderLanguageTab(tc,pkgKey,ph);
         body.appendChild(tc);
       }
       else if(activeTab==='ref'){
@@ -3401,7 +3877,8 @@ function abPayload(){
     version:3,autoBackup:true,saved:new Date().toISOString(),
     userPkgs:ST.userPkgs,projects:ST.projects,activeProject:ST.activeProject,
     prereqs:ST.prereqs,toolbox:ST.toolbox,refGlobal:ST.refGlobal,refTopics:ST.refTopics,
-    notesGlobal:ST.notesGlobal,talkGlobal:ST.talkGlobal,covGlobal:ST.covGlobal,uiTheme:ST.uiTheme,onenoteLink:ST.onenoteLink
+    notesGlobal:ST.notesGlobal,talkGlobal:ST.talkGlobal,covGlobal:ST.covGlobal,uiTheme:ST.uiTheme,onenoteLink:ST.onenoteLink,
+    sayCards:ST.sayCards,saySeedV:ST.saySeedV,sfHours:ST.sfHours
   },null,1);
 }
 async function abWriteNow(){
@@ -3462,6 +3939,9 @@ async function abInit(){
           if(data.notesGlobal)ST.notesGlobal=data.notesGlobal;
           if(data.talkGlobal)ST.talkGlobal=data.talkGlobal;
           if(data.covGlobal)ST.covGlobal=data.covGlobal;
+          if(data.sayCards)ST.sayCards=data.sayCards;
+          if(data.saySeedV)ST.saySeedV=data.saySeedV;
+          if(data.sfHours&&Array.isArray(data.sfHours.projects))ST.sfHours=data.sfHours;
           if(data.uiTheme){ST.uiTheme=data.uiTheme;applyTheme(data.uiTheme)}
           if(data.onenoteLink){const l=parseOneNoteLink((data.onenoteLink.web||'')+' '+(data.onenoteLink.desk||''));if(l)ST.onenoteLink=l}
           save();renderAll();showToast('Restored from auto-backup file');
@@ -3513,6 +3993,7 @@ function migrateSharedKnowledge(){
 migrateSharedKnowledge();
 mergeSharedCoverage();
 migrateRefTopics();
+saySeed();
 
 renderAll();
 applyTheme(getTheme());
